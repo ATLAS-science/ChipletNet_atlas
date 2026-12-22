@@ -1,0 +1,6 @@
+# ChipletNet 2027 (1st ChipletNet), held with FCRC 2027
+# source: https://chiplet-networks.github.io/nsfworkshop2027/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Hakim Weatherspoon {Hakim Weatherspoon Dblpwxhakimweatherspoon} [organizer]; Matthew D. Sinclair {Matthew D. Sinclair Dblpchxjhjg} [organizer]; Ming Liu {Ming Liu Dblpcaxcadjych} [organizer]
