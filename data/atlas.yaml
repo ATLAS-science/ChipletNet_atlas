@@ -1,0 +1,23 @@
+# Settings of the ChipletNet atlas. Read by tools/build_atlas.py.
+id: chipletnet
+short: "ChipletNet"
+name: "NSF Workshop Chiplets Are Here - How Do We Adapt?"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ChipletNet_atlas
+site: https://atlas-science.github.io/ChipletNet_atlas/
+intro: >-
+  Every circle is a person who takes part in ChipletNet, a workshop on chiplets: small chips that are put together
+  like bricks to make a big one. Its question is how networks, programs, operating systems and processors should
+  change when a computer is made of many such bricks.
+  The first ChipletNet, "Chiplets Are Here - How Do We Adapt?", is planned for June 10-11, 2027 in Atlanta,
+  together with FCRC 2027. It has not taken place yet, so for now the map shows only its organizers.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programme and the speakers of 2027, which the workshop has not published yet.
+talks_note: >-
+  Keynotes, talks and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

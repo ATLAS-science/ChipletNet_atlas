@@ -1,0 +1,4 @@
+# One row per programme item of ChipletNet. Read by tools/import_items.py.
+year	kind	title	people	source
+2027	session	Organizers		https://chiplet-networks.github.io/nsfworkshop2027/
+2027	talk	Organizing committee	Hakim Weatherspoon [organizer]#w/HakimWeatherspoon;Matthew D. Sinclair [organizer]#27/9796;Ming Liu [organizer]#20/2039-27	https://chiplet-networks.github.io/nsfworkshop2027/
